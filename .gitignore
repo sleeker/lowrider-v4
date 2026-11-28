@@ -1,0 +1,13 @@
+# Third-party official V1E STLs (downloaded locally per stls/official/README.md)
+stls/official/*.stl
+stls/official/*.STL
+stls/official/*.3mf
+stls/official/*.zip
+stls/official/*.dxf
+
+# OpenSCAD & OS temporary files
+*.scad.bak
+*.csg
+.DS_Store
+Thumbs.db
+*~
