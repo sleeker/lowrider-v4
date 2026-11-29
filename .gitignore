@@ -1,9 +1,12 @@
-# Third-party official V1E STLs (downloaded locally per stls/official/README.md)
-stls/official/*.stl
-stls/official/*.STL
-stls/official/*.3mf
-stls/official/*.zip
-stls/official/*.dxf
+# Third-party official V1E STLs/STEPs/DXFs/PDFs (staged locally per stls/official/README.md)
+stls/official/**/*.stl
+stls/official/**/*.STL
+stls/official/**/*.3mf
+stls/official/**/*.zip
+stls/official/**/*.dxf
+stls/official/**/*.step
+stls/official/**/*.STEP
+stls/official/**/*.pdf
 
 # OpenSCAD & OS temporary files
 *.scad.bak

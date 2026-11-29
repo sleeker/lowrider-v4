@@ -34,9 +34,9 @@ V1 Engineering designs the LowRider v4 around **high stiffness (Young's modulus)
 
 ## 2. Official V1 Engineering 3D Printed Parts (`32 mm` Metric Build)
 
-Download the official CC-BY-NC-SA 4.0 STL/3MF files into [`stls/official/`](stls/official/README.md) from:
-- **Core Machine (`32 mm` variants)**: <https://www.printables.com/model/1034840-lowrider-4-cnc> (or MakerWorld #976448)
-- **65 mm Tool Mount & Dust Shoe (Makita 700 / 710 W ER11)**: <https://www.printables.com/model/1033926-makita-701-tool-mount-and-dust-shoe-for-the-lowrid>
+All **37 official `32 mm` STLs**, **official XZ plate DXFs**, and **reference STEP files** are downloaded and organized by infill % in [`stls/official/`](stls/official/README.md) (`29.5 mm` and `30 mm` files excluded; all 37 STLs verified to fit the Bambu Lab A1 `256 × 256 × 256 mm` bed):
+- **Core Machine (`32 mm` variants)**: <https://www.printables.com/model/1034840-lowrider-4-cnc>
+- **65 mm Tool Mount, Dust Shoe & TPU Bristles (Makita 700 / 710 W ER11)**: <https://www.printables.com/model/1033926-makita-701-tool-mount-and-dust-shoe-for-the-lowrid>
 - **Jackpot3 Control Box**: <https://www.printables.com/model/1434650-jackpot3-box>
 
 > **No supports, keep default orientation, 3–4 perimeters (0.4/0.6 mm hardened nozzle), rectilinear/gyroid infill.** Always print `Z_Stub` + `Z_Nut` first as a fit/skew test before printing the Core!
